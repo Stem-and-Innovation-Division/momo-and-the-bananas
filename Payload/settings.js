@@ -1,0 +1,1 @@
+PubViewer.Document.Settings = {"appIdentifier":"FB0B2C2A9A7741FABFA16CAE7BCC3004","appName":"Monkey and Banana Project","backgroundColor":"#EFEEE8","facingPagesInLandscape":false,"lockOrientation":false,"restoreLatestPage":true};

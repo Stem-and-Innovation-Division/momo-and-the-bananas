@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Monkey and Banana Project</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover">
+</head>
+<body style="opacity: 0;">
+<script type="text/javascript">
+  function getCookie(name) {
+    const ca = document.cookie.split(';');
+    const caLen = ca.length;
+    const cookieName = `${name}=`;
+    let c;
+    for (let i = 0; i < caLen; i += 1) {
+      c = ca[i].replace(/^\s+/g, '');
+      if (c.indexOf(cookieName) === 0) {
+        return c.substring(cookieName.length, c.length);
+      }
+    }
+    return '';
+  }
+  
+  var xreaderjsUrl = decodeURIComponent(getCookie("xreaderjs_url"));
+  var myScript = document.createElement("script");
+  myScript.setAttribute("src", xreaderjsUrl);
+  document.head.appendChild(myScript);
+</script>
+</body>
+
+</html>

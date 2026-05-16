@@ -1,0 +1,384 @@
+div.SCContent {
+	overflow-x: hidden;
+	overflow-y: hidden;
+}
+
+.SCAnimation canvas {
+	/*
+	-ms-transform: scale(0.5);
+	-moz-transform: scale(0.5);
+	-webkit-transform: scale(0.5);
+	transform: scale(0.5);
+	-ms-transform-origin: 0px 0px;
+	-moz-transform-origin: 0px 0px;
+	-webkit-transform-origin: 0px 0px;
+	transform-origin: 0px 0px;
+	*/
+	pointer-events: none;
+}
+
+
+div#obj2733 {
+position: absolute;
+overflow: hidden;
+top: 691px;
+left: 104px;
+width: 60px;
+height: 62px;
+opacity: 1;
+z-index: 2;
+display:block;
+pointer-events: auto;
+
+user-select: none;  
+-moz-user-select: none;
+-webkit-user-select: none;
+-ms-user-select: none;
+}
+img#obj2733_img {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 60px;
+	height: 62px;
+}
+div#obj2736 {
+position: absolute;
+overflow: hidden;
+top: 697px;
+left: 949px;
+width: 60px;
+height: 62px;
+opacity: 1;
+z-index: 3;
+display:block;
+pointer-events: auto;
+
+user-select: none;  
+-moz-user-select: none;
+-webkit-user-select: none;
+-ms-user-select: none;
+}
+img#obj2736_img {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 60px;
+	height: 62px;
+}
+div#obj2739 {
+position: absolute;
+overflow: hidden;
+top: 698px;
+left: 1051px;
+width: 60px;
+height: 62px;
+opacity: 1;
+z-index: 4;
+display:block;
+pointer-events: auto;
+
+user-select: none;  
+-moz-user-select: none;
+-webkit-user-select: none;
+-ms-user-select: none;
+}
+img#obj2739_img {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 60px;
+	height: 62px;
+}
+div#obj2761 {
+position: absolute;
+overflow: hidden;
+top: 697px;
+left: 1153px;
+width: 60px;
+height: 62px;
+opacity: 1;
+z-index: 7;
+display:block;
+pointer-events: auto;
+
+user-select: none;  
+-moz-user-select: none;
+-webkit-user-select: none;
+-ms-user-select: none;
+}
+img#obj2761_img {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 60px;
+	height: 62px;
+}
+div#obj2742 {
+position: absolute;
+overflow: hidden;
+top: 697px;
+left: 1152px;
+width: 60px;
+height: 62px;
+opacity: 1;
+z-index: 5;
+display:none;
+pointer-events: auto;
+
+user-select: none;  
+-moz-user-select: none;
+-webkit-user-select: none;
+-ms-user-select: none;
+}
+img#obj2742_img {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 60px;
+	height: 62px;
+}
+div#obj2758 {
+position: absolute;
+overflow: hidden;
+top: 696px;
+left: 1258px;
+width: 60px;
+height: 62px;
+opacity: 1;
+z-index: 6;
+display:block;
+pointer-events: auto;
+-webkit-transform: rotate(178.4725deg);
+-moz-transform: rotate(178.4725deg);
+transform: rotate(178.4725deg);
+user-select: none;  
+-moz-user-select: none;
+-webkit-user-select: none;
+-ms-user-select: none;
+}
+img#obj2758_img {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	width: 60px;
+	height: 62px;
+}
+
+div#obj2729 {
+position: absolute;
+overflow: visible;
+top: 87px;
+left: 81px;
+width: 1014px;
+height: 57px;
+opacity: 1;
+z-index: 0;
+display:block;
+pointer-events: auto;
+user-select: text;  
+-moz-user-select: text;
+-webkit-user-select: text;
+-ms-user-select: text;
+
+}
+div#obj2729_content {
+}
+
+
+
+div#obj2731 {
+position: absolute;
+overflow: hidden;
+top: 689px;
+left: 0px;
+width: 1366px;
+height: 78px;
+opacity: 1;
+z-index: 1;
+display:block;
+pointer-events: none;
+
+user-select: none;  
+-moz-user-select: none;
+-webkit-user-select: none;
+-ms-user-select: none;
+background-image: none;
+border-color: #000000;
+border-width: 1px;
+border-style: solid;
+border-radius: 8px;
+-moz-border-radius: 8px;
+-webkit-border-radius: 8px;
+background-color: #060606;
+background-repeat: repeat;
+}
+#obj2890 {
+position: absolute;
+overflow: hidden;
+top: 300px;
+left: 892px;
+width: 441px;
+height: 391px;
+opacity: 1;
+z-index: 9;
+display:none;
+pointer-events: auto;
+
+user-select: none;  
+-moz-user-select: none;
+-webkit-user-select: none;
+-ms-user-select: none;
+background-color: #000000;
+}
+
+
+
+
+
+
+
+
+#obj2800 {
+  position: absolute;
+overflow: hidden;
+top: 175px;
+left: 89px;
+width: 951px;
+height: 467px;
+opacity: 1;
+z-index: 8;
+display:block;
+pointer-events: auto;
+
+user-select: none;  
+-moz-user-select: none;
+-webkit-user-select: none;
+-ms-user-select: none;
+  padding: 10px;
+  color: #000000;
+}
+#obj2800 h2 {
+  display: block;
+}
+#obj2800 .truefalse-container {
+  display: flex;
+  flex-direction: column;
+  /* position: absolute; */
+  /* top: 0px; */
+  /* left: 0px; */
+  width: 100%;
+  height: 100%;
+}
+
+#obj2800, #obj2800 button {
+  font-family: inherit;
+  font-size: 25px;
+  color: #000000;
+}
+#obj2800 .wrapper {
+  margin-top: 10px;
+  margin-top: max(10px, 10px);
+  margin-bottom: 10px;
+  margin-bottom: max(10px, 10px);
+}
+#obj2800 .statement:nth-child(odd) {
+  background-color: rgba(230,230,230,0.4901961);
+}
+#obj2800 .toolbox {
+  flex: 1;
+  display: block;
+}
+#obj2800 .pagination > div {
+  background-repeat: no-repeat;
+  z-index: 2;
+}
+div#obj2800 .prev {
+  background-image: url("../../images/sctruefalse-up.png");
+  background-size: 50px 50px;
+  width: 50px;
+  height: 50px;
+}
+div#obj2800 .next {
+  background-image: url("../../images/sctruefalse-down.png");
+  background-size: 50px 50px;
+  width:  50px;
+  height: 50px;
+}
+#obj2800 .label input[type="radio"] {
+  /* position: absolute;
+  opacity: 0; */
+  cursor: pointer;
+  height: 100%;
+  width: 100%;
+}
+#obj2800 input[type="radio"]:focus-visible + label {
+	outline: 5px solid highlight;
+	/* outline: 5px solid -webkit-focus-ring-color; */
+}
+
+#obj2800 .label {
+  position: relative;
+}
+#obj2800 .label label > span {
+  margin-left: 5px;
+}
+#obj2800 .label label {
+  background-image : url("../../images/sctruefalse-radio-off.png");
+  background-size: 22px 22px;
+  background-repeat: no-repeat;
+  background-position: left center;
+  padding-left: 22px;
+  display: inline-block;
+  background-repeat: no-repeat;
+  background-position-x: 0px;
+  background-position-y: 3px;
+  vertical-align: top;
+  cursor: pointer;
+  min-height: 30px;
+  line-height: 30px;
+}
+#obj2800 .label input[type="radio"]:checked + label {
+  background-image : url("../../images/sctruefalse-radio-on.png");
+  background-size: 22px 22px;
+}
+#obj2800 .label input[type="radio"].right:checked + label {
+  background-image : url("../../images/sctruefalse-radio-right.png");
+  background-size: 22px 22px;
+  }
+#obj2800 .label input[type="radio"].wrong:checked + label {
+  background-image : url("../../images/sctruefalse-radio-wrong.png");
+  background-size: 22px 22px;
+}
+#obj2800 .label input[type="radio"].missed + label {
+  background-image : url("../../images/sctruefalse-radio-missed.png");
+  background-size: 22px 22px;
+}
+
+#obj2800  .finale-true-false {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.2em;
+}
+#obj2800  .finale-true-false:last-child {
+  margin-right: 0px;
+}
+#obj2800 .finale-true-false > span {
+    /* padding-left: 25px; */
+}
+
+
+
+body {
+font-family: Lato, Arial, Helvetica, Sans-Serif;
+font-size: 20px;
+line-height: 1.2;
+color: #000000
+}
+p, h1, h2, h3, h4, h5, h6 { margin: 0px; padding: 0px; font-size: inherit; font-weight: inherit; line-height: inherit; }
+:link { color: #0A52A2; }
+:visited { color: #5B2599; }
+
+.SCPage {
+background-color: #FFFFFF
+}

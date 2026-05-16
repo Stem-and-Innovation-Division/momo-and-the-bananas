@@ -1,0 +1,599 @@
+<?xml version="1.0"?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="BookID" version="3.0" prefix="rendition: http://www.idpf.org/vocab/rendition/# ibooks: http://vocabulary.itunes.apple.com/rdf/ibooks/vocabulary-extensions-1.0/" xml:lang="en" >
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+<!-- METADATA -->
+	<meta name="generator" content="PubCoder for Mac OS X"/>
+	<meta property="rendition:layout">pre-paginated</meta>	
+	<meta property="rendition:orientation">auto</meta>
+	<meta property="rendition:spread">none</meta>
+	<meta property="dcterms:modified">2026-05-16T05:16:37Z</meta>
+	<meta property="media:active-class">-epub-media-overlay-active</meta>
+	<meta property="media:duration">00:02:00</meta>
+	<meta property="media:duration" refines="#smil18">00:00:03</meta>
+<meta property="media:duration" refines="#smil25">00:00:08</meta>
+<meta property="media:duration" refines="#smil32">00:00:04</meta>
+<meta property="media:duration" refines="#smil39">00:00:07</meta>
+<meta property="media:duration" refines="#smil46">00:00:08</meta>
+<meta property="media:duration" refines="#smil53">00:00:06</meta>
+<meta property="media:duration" refines="#smil60">00:00:04</meta>
+<meta property="media:duration" refines="#smil67">00:00:05</meta>
+<meta property="media:duration" refines="#smil74">00:00:02</meta>
+<meta property="media:duration" refines="#smil81">00:00:04</meta>
+<meta property="media:duration" refines="#smil88">00:00:02</meta>
+<meta property="media:duration" refines="#smil95">00:00:02</meta>
+<meta property="media:duration" refines="#smil102">00:00:03</meta>
+<meta property="media:duration" refines="#smil109">00:00:03</meta>
+<meta property="media:duration" refines="#smil116">00:00:10</meta>
+<meta property="media:duration" refines="#smil122">00:00:02</meta>
+<meta property="media:duration" refines="#smil128">00:00:02</meta>
+<meta property="media:duration" refines="#smil134">00:00:02</meta>
+<meta property="media:duration" refines="#smil141">00:00:05</meta>
+<meta property="media:duration" refines="#smil148">00:00:06</meta>
+<meta property="media:duration" refines="#smil155">00:00:06</meta>
+<meta property="media:duration" refines="#smil162">00:00:04</meta>
+<meta property="media:duration" refines="#smil169">00:00:05</meta>
+<meta property="media:duration" refines="#smil176">00:00:06</meta>
+<meta property="media:duration" refines="#smil183">00:00:05</meta>
+<meta property="media:duration" refines="#smil190">00:00:05</meta>
+<meta property="media:duration" refines="#smil192">00:00:01</meta>
+	<dc:title>Monkey and Banana Project</dc:title>
+	<dc:creator>DSE, MoESD</dc:creator>
+	<dc:description>Powered by PubCoder</dc:description>
+	<dc:publisher>DSE, MoESD</dc:publisher>
+	<dc:date>2026-05-16</dc:date>
+	<dc:rights>© 2026 DSE, MoESD</dc:rights>
+	<dc:language>en</dc:language>
+	<dc:identifier id="BookID">E616A97F11194B4FBF2527DB5C0B0F4F</dc:identifier>
+	<meta name="cover" content="cover-image" />
+	
+</metadata>	
+<!-- MANIFEST -->
+	<manifest>
+<!-- GENERAL ASSETS  -->
+		<item id="toc" href="toc.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+		<item id="cssContent" href="css/general.styles.css" media-type="text/css"/>
+		<item id="animateCss" href="css/animate.css" media-type="text/css"/>
+		<item id="jqueryUI" href="css/jquery-ui.min.css" media-type="text/css"/>
+		<item id="jqueryUI-structure" href="css/jquery-ui.structure.min.css" media-type="text/css"/>
+		<item id="jqueryUI-theme" href="css/jquery-ui.theme.min.css" media-type="text/css"/>
+		<item id="cover-image" properties="cover-image" href="assets/images/pubcoder_book_cover.jpg" media-type="image/jpeg"/>
+		
+		<item id="SCNavigationLeft-image" href="images/scnavigation-prev-btn.png" media-type="image/png"/>
+		<item id="SCNavigationLeft-image-active" href="images/scnavigation-prev-btn-active.png" media-type="image/png"/>
+		<item id="SCNavigationLeft-image-hover" href="images/scnavigation-prev-btn-hover.png" media-type="image/png"/>
+		<item id="SCNavigationRight-image" href="images/scnavigation-next-btn.png" media-type="image/png"/>
+		<item id="SCNavigationRight-image-active" href="images/scnavigation-next-btn-active.png" media-type="image/png"/>
+		<item id="SCNavigationRight-image-hover" href="images/scnavigation-next-btn-hover.png" media-type="image/png"/>
+		<item id="SCPhotoGallery-fullscreen-close-image" href="images/scphotogallery-fullscreen-close.png" media-type="image/png"/>
+		<item id="SCPhotoGallery-fullscreen-open-image" href="images/scphotogallery-fullscreen-open.png" media-type="image/png"/>
+		<item id="SCPhotoGallery-index-close-image" href="images/scphotogallery-index-close.png" media-type="image/png"/>
+		<item id="SCPhotoGallery-index-open-image" href="images/scphotogallery-index-open.png" media-type="image/png"/>
+		<item id="SCPhotoGallery-next-image" href="images/scphotogallery-next.png" media-type="image/png"/>
+		<item id="SCPhotoGallery-prev-image" href="images/scphotogallery-prev.png" media-type="image/png"/>
+		<item id="SCPhotoGallery-thumb-next-image" href="images/scphotogallery-thumb-next.png" media-type="image/png"/>
+		<item id="SCPhotoGallery-thumb-prev-image" href="images/scphotogallery-thumb-prev.png" media-type="image/png"/>
+		
+		<item id="SCFillInTheGaps-answer-right" href="images/scfillin-radio-right.png" media-type="image/png"/>
+		<item id="SCFillInTheGaps-answer-wrong" href="images/scfillin-radio-wrong.png" media-type="image/png"/>
+		
+		<item id="SCQuiz-check-off" href="images/scquiz-check-off.png" media-type="image/png"/>
+		<item id="SCQuiz-check-on" href="images/scquiz-check-on.png" media-type="image/png"/>
+		<item id="SCQuiz-check-right" href="images/scquiz-check-right.png" media-type="image/png"/>
+		<item id="SCQuiz-check-wrong" href="images/scquiz-check-wrong.png" media-type="image/png"/>
+		<item id="SCQuiz-radio-off" href="images/scquiz-radio-off.png" media-type="image/png"/>
+		<item id="SCQuiz-radio-on" href="images/scquiz-radio-on.png" media-type="image/png"/>
+		<item id="SCQuiz-radio-right" href="images/scquiz-radio-right.png" media-type="image/png"/>
+		<item id="SCQuiz-radio-wrong" href="images/scquiz-radio-wrong.png" media-type="image/png"/>
+		<item id="SCQuiz-next" href="images/scquiz-next.png" media-type="image/png"/>
+		<item id="SCQuiz-prev" href="images/scquiz-prev.png" media-type="image/png"/>
+		<item id="SCQuiz-radio-missed" href="images/scquiz-radio-missed.png" media-type="image/png"/>
+		<item id="SCQuiz-check-missed" href="images/scquiz-check-missed.png" media-type="image/png"/>
+		<item id="SCDrawer-trash" href="images/scdrawer-trash.png" media-type="image/png"/>
+        <item id="SCDrawer-transparent" href="images/scdrawer-transparent_color.png" media-type="image/png"/>
+        <item id="SCDrawer-tool-drawer" href="images/scdrawer-draw_tool_icon.png" media-type="image/png"/>
+        <item id="SCDrawer-tool-eraser" href="images/scdrawer-erase_tool_icon.png" media-type="image/png"/>
+        <item id="SCDrawer-tool-filler" href="images/scdrawer-fill_tool_icon.png" media-type="image/png"/>
+        <item id="SCDrawer-tool-crayon" href="images/scdrawer-crayon_tool_icon.png" media-type="image/png"/>
+		
+		<item id="scdrawer-brush_svg" href="images/scdrawer-brush.svg" media-type="image/svg+xml"/>
+		<item id="scdrawer-close_svg" href="images/scdrawer-close.svg" media-type="image/svg+xml"/>
+		<item id="scdrawer-eraser_svg" href="images/scdrawer-eraser.svg" media-type="image/svg+xml"/>
+		<item id="scdrawer-fill_svg" href="images/scdrawer-fill.svg" media-type="image/svg+xml"/>
+		<item id="scdrawer-highlighter_svg" href="images/scdrawer-highlighter.svg" media-type="image/svg+xml"/>
+		<item id="scdrawer-note_svg" href="images/scdrawer-note.svg" media-type="image/svg+xml"/>
+		<item id="scdrawer-pencil_svg" href="images/scdrawer-pencil.svg" media-type="image/svg+xml"/>
+		<item id="scdrawer-redo_svg" href="images/scdrawer-redo.svg" media-type="image/svg+xml"/>
+		<item id="scdrawer-trash_svg" href="images/scdrawer-trash.svg" media-type="image/svg+xml"/>
+		<item id="scdrawer-undo_svg" href="images/scdrawer-undo.svg" media-type="image/svg+xml"/>
+		<item id="sctruefalse-down" href="images/sctruefalse-down.png" media-type="image/png"/>
+		<item id="sctruefalse-radio-missed" href="images/sctruefalse-radio-missed.png" media-type="image/png"/>
+		<item id="sctruefalse-radio-off" href="images/sctruefalse-radio-off.png" media-type="image/png"/>
+		<item id="sctruefalse-radio-on" href="images/sctruefalse-radio-on.png" media-type="image/png"/>
+		<item id="sctruefalse-radio-right" href="images/sctruefalse-radio-right.png" media-type="image/png"/>
+		<item id="sctruefalse-radio-wrong" href="images/sctruefalse-radio-wrong.png" media-type="image/png"/>
+		<item id="sctruefalse-up" href="images/sctruefalse-up.png" media-type="image/png"/>
+		<item id="ui-icons_444444_256x240" href="images/ui-icons_444444_256x240.png" media-type="image/png"/>
+		<item id="ui-icons_555555_256x240" href="images/ui-icons_555555_256x240.png" media-type="image/png"/>
+		<item id="ui-icons_777620_256x240" href="images/ui-icons_777620_256x240.png" media-type="image/png"/>
+		<item id="ui-icons_777777_256x240" href="images/ui-icons_777777_256x240.png" media-type="image/png"/>
+		<item id="ui-icons_cc0000_256x240" href="images/ui-icons_cc0000_256x240.png" media-type="image/png"/>
+		<item id="ui-icons_ffffff_256x240" href="images/ui-icons_ffffff_256x240.png" media-type="image/png"/>
+		<item id="scdmodal-close_svg" href="images/scmodal-close.svg" media-type="image/svg+xml"/>
+<!-- FONTS -->		
+		
+<item id="font1" href="fonts/OpenDyslexic3.ttf" media-type="application/font-sfnt"/>
+<item id="font2" href="fonts/Anonymous-Pro.ttf" media-type="application/font-sfnt"/>
+<item id="font3" href="fonts/Droid-Sans.ttf" media-type="application/font-sfnt"/>
+<item id="font4" href="fonts/Tinos.ttf" media-type="application/font-sfnt"/>
+<item id="font5" href="fonts/Didot.ttf" media-type="application/font-sfnt"/>
+<item id="font6" href="fonts/Roboto-Mono.ttf" media-type="application/font-sfnt"/>
+<item id="font7" href="fonts/Roboto-Slab.ttf" media-type="application/font-sfnt"/>
+<item id="font8" href="fonts/Open-Sans.ttf" media-type="application/font-sfnt"/>
+<item id="font9" href="fonts/Roboto.ttf" media-type="application/font-sfnt"/>
+<item id="font10" href="fonts/Source-Sans-Pro.ttf" media-type="application/font-sfnt"/>
+<item id="font11" href="fonts/Source-Code-Pro.ttf" media-type="application/font-sfnt"/>
+<item id="font12" href="fonts/Droid-Serif.ttf" media-type="application/font-sfnt"/>
+<item id="font13" href="fonts/Droid-Sans-Mono.ttf" media-type="application/font-sfnt"/>
+<item id="font14" href="fonts/Lato.ttf" media-type="application/font-sfnt"/>
+<!-- JAVASCRIPT -->
+				<item id="jquery" href="js/jquery.js" media-type="text/javascript" />
+		<item id="jquery_ui" href="js/jquery-ui.min.js" media-type="text/javascript" />
+        <item id="spritespin_api" href="js/spritespin.api.js" media-type="text/javascript" />
+        <item id="spritespin" href="js/spritespin.js" media-type="text/javascript" />
+		<item id="spritespin_mod_360" href="js/spritespin.mod-360.js" media-type="text/javascript" />
+		<item id="jquery_scrollTo" href="js/jquery.scrollTo.min.js" media-type="text/javascript" />
+		<item id="jquery_easie" href="js/jquery.easie-min.js" media-type="text/javascript" />
+		<item id="jquery_move" href='js/jquery.move.js' media-type="text/javascript" />
+		<item id="jquery_SCswipe" href='js/jquery.SCswipe.js' media-type="text/javascript" />
+		<item id="jquery-css-transform" href='js/jquery-css-transform.js' media-type="text/javascript" />
+		<item id="jquery-animate-css-rotate-scale" href='js/jquery-animate-css-rotate-scale.js' media-type="text/javascript" />
+		<item id="jquery-animate-shadow" href='js/jquery.animate-shadow-min.js' media-type="text/javascript" />
+		<item id="jquery-animate-dropshadow" href='js/jquery.animate-dropshadow.js' media-type="text/javascript" />
+        <item id="jquery_panzoom_js" href='js/jquery.panzoom.min.js' media-type="text/javascript" />
+        <item id="underscore_js" href='js/underscore-min.js' media-type="text/javascript" />
+		<item id="remodal_js" href='js/remodal.js' media-type="text/javascript" />
+		<item id="pubcoder_js" href='js/pubcoder.js' media-type="text/javascript" />
+		<item id="pubcoder_devicemotion_js" href='js/pubcoder.devicemotion.js' media-type="text/javascript" />
+		<item id="pubcoder_general_functions" href='js/general.functions.js' media-type="text/javascript" />
+		<item id="unmask_js" href='js/unmask.js' media-type="text/javascript" />
+		<item id="swiper_js" href='js/idangerous.swiper-2.3.js' media-type="text/javascript" />
+		<item id="photogallery_js" href='js/photogallery.js' media-type="text/javascript" />
+		<item id="quiz_multi_js" href='js/quiz-multi.js' media-type="text/javascript" />
+		<item id="drawer_js" href='js/drawer.js' media-type="text/javascript" />
+		<item id="drawer_flood_fill_js" href='js/flood_fill.js' media-type="text/javascript" />
+        <item id="scw_widgets_js" href='js/scw_widgets.js' media-type="text/javascript" />
+        <item id="scw_panzoom_js" href='js/scw_panzoom.js' media-type="text/javascript" />
+        <item id="scw_memory_game_js" href='js/scw_memory_game.js' media-type="text/javascript" />
+		<item id="hammer_min_js" href='js/hammer.min.js' media-type="text/javascript" />
+		<item id="crossword_js" href="js/crossword.js" media-type="text/javascript" />
+		<item id="fill_in_js" href="js/fill-in.js" media-type="text/javascript" />
+		<item id="jquery_ui_touch-punch_js" href="js/jquery.ui.touch-punch.js" media-type="text/javascript" />
+		<item id="matchWordWithPicture_js" href="js/matchWordWithPicture.js" media-type="text/javascript" />
+		<item id="trueFalse_js" href="js/trueFalse.js" media-type="text/javascript" />
+		<item id="editable_text_js" href="js/editable-text.js" media-type="text/javascript" />
+		
+<!-- SHARED ASSETS -->
+		
+<!-- PAGES ASSETS -->
+		<!--page 1-->
+<item id="js1" href="assets/1/actions.js" media-type="text/javascript" />
+<item id="css1" href="assets/1/styles.css" media-type="text/css"/>
+<item id="page1" pageid="2"
+      href="assets/1/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil18" properties="svg scripted"
+      
+      />
+<item id="obj3498_image" href="assets/images/obj3498_image.jpeg" media-type="image/jpeg" />
+<item id="obj5_image" href="assets/images/obj5_image.jpeg" media-type="image/jpeg" />
+<item id="obj664_image" href="assets/images/obj664_image.jpeg" media-type="image/jpeg" />
+<item id="obj74_image" href="assets/images/obj74_image.jpeg" media-type="image/jpeg" />
+<item id="obj77_image" href="assets/images/obj77_image.jpeg" media-type="image/jpeg" />
+<item id="obj480_image" href="assets/images/obj480_image.jpeg" media-type="image/jpeg" />
+<item id="obj92_image" href="assets/images/obj92_image.png" media-type="image/png" />
+<item id="video17" href="assets/video/Cover-Page.mp4" media-type="video/mp4" />
+<item id="obj63_image" href="assets/images/obj63_image.png" media-type="image/png" />
+<item id="thumbnail1" href="assets/1/thumbnail.png" media-type="image/png" />
+<item id="loading1" href="assets/1/loading.jpg" media-type="image/jpeg" />
+<item id="audio19" href="assets/1/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil18" href="assets/1/spe.smil" media-type="application/smil+xml"/>
+<!--page 1: end-->
+<!--page 2-->
+<item id="js2" href="assets/2/actions.js" media-type="text/javascript" />
+<item id="css2" href="assets/2/styles.css" media-type="text/css"/>
+<item id="page2" pageid="3"
+      href="assets/2/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil25" properties="svg scripted"
+      
+      />
+<item id="obj8_image" href="assets/images/obj8_image.jpeg" media-type="image/jpeg" />
+<item id="obj118_image" href="assets/images/obj118_image.jpeg" media-type="image/jpeg" />
+<item id="obj495_image" href="assets/images/obj495_image.jpeg" media-type="image/jpeg" />
+<item id="obj124_image" href="assets/images/obj124_image.jpeg" media-type="image/jpeg" />
+<item id="video24" href="assets/video/Page1-2.mp4" media-type="video/mp4" />
+<item id="thumbnail2" href="assets/2/thumbnail.png" media-type="image/png" />
+<item id="loading2" href="assets/2/loading.jpg" media-type="image/jpeg" />
+<item id="audio26" href="assets/2/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil25" href="assets/2/spe.smil" media-type="application/smil+xml"/>
+<!--page 2: end-->
+<!--page 3-->
+<item id="js3" href="assets/3/actions.js" media-type="text/javascript" />
+<item id="css3" href="assets/3/styles.css" media-type="text/css"/>
+<item id="page3" pageid="685"
+      href="assets/3/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil32" properties="svg scripted"
+      
+      />
+<item id="obj1040_image" href="assets/images/obj1040_image.jpeg" media-type="image/jpeg" />
+<item id="video31" href="assets/video/Page2-2.mp4" media-type="video/mp4" />
+<item id="thumbnail3" href="assets/3/thumbnail.png" media-type="image/png" />
+<item id="loading3" href="assets/3/loading.jpg" media-type="image/jpeg" />
+<item id="audio33" href="assets/3/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil32" href="assets/3/spe.smil" media-type="application/smil+xml"/>
+<!--page 3: end-->
+<!--page 4-->
+<item id="js4" href="assets/4/actions.js" media-type="text/javascript" />
+<item id="css4" href="assets/4/styles.css" media-type="text/css"/>
+<item id="page4" pageid="871"
+      href="assets/4/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil39" properties="svg scripted"
+      
+      />
+<item id="obj1035_image" href="assets/images/obj1035_image.jpeg" media-type="image/jpeg" />
+<item id="video38" href="assets/video/Page3nbg.mp4" media-type="video/mp4" />
+<item id="thumbnail4" href="assets/4/thumbnail.png" media-type="image/png" />
+<item id="loading4" href="assets/4/loading.jpg" media-type="image/jpeg" />
+<item id="audio40" href="assets/4/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil39" href="assets/4/spe.smil" media-type="application/smil+xml"/>
+<!--page 4: end-->
+<!--page 5-->
+<item id="js5" href="assets/5/actions.js" media-type="text/javascript" />
+<item id="css5" href="assets/5/styles.css" media-type="text/css"/>
+<item id="page5" pageid="925"
+      href="assets/5/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil46" properties="svg scripted"
+      
+      />
+<item id="obj1033_image" href="assets/images/obj1033_image.jpeg" media-type="image/jpeg" />
+<item id="obj964_image" href="assets/images/obj964_image.jpeg" media-type="image/jpeg" />
+<item id="video45" href="assets/video/Page-4-5.mp4" media-type="video/mp4" />
+<item id="thumbnail5" href="assets/5/thumbnail.png" media-type="image/png" />
+<item id="loading5" href="assets/5/loading.jpg" media-type="image/jpeg" />
+<item id="audio47" href="assets/5/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil46" href="assets/5/spe.smil" media-type="application/smil+xml"/>
+<!--page 5: end-->
+<!--page 6-->
+<item id="js6" href="assets/6/actions.js" media-type="text/javascript" />
+<item id="css6" href="assets/6/styles.css" media-type="text/css"/>
+<item id="page6" pageid="977"
+      href="assets/6/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil53" properties="svg scripted"
+      
+      />
+<item id="obj1031_image" href="assets/images/obj1031_image.jpeg" media-type="image/jpeg" />
+<item id="video48" href="assets/video/Page-5.mp4" media-type="video/mp4" />
+<item id="thumbnail6" href="assets/6/thumbnail.png" media-type="image/png" />
+<item id="loading6" href="assets/6/loading.jpg" media-type="image/jpeg" />
+<item id="audio54" href="assets/6/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil53" href="assets/6/spe.smil" media-type="application/smil+xml"/>
+<!--page 6: end-->
+<!--page 7-->
+<item id="js7" href="assets/7/actions.js" media-type="text/javascript" />
+<item id="css7" href="assets/7/styles.css" media-type="text/css"/>
+<item id="page7" pageid="1042"
+      href="assets/7/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil60" properties="svg scripted"
+      
+      />
+<item id="obj1092_image" href="assets/images/obj1092_image.jpeg" media-type="image/jpeg" />
+<item id="video59" href="assets/video/Page-6.mp4" media-type="video/mp4" />
+<item id="thumbnail7" href="assets/7/thumbnail.png" media-type="image/png" />
+<item id="loading7" href="assets/7/loading.jpg" media-type="image/jpeg" />
+<item id="audio61" href="assets/7/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil60" href="assets/7/spe.smil" media-type="application/smil+xml"/>
+<!--page 7: end-->
+<!--page 8-->
+<item id="js8" href="assets/8/actions.js" media-type="text/javascript" />
+<item id="css8" href="assets/8/styles.css" media-type="text/css"/>
+<item id="page8" pageid="1137"
+      href="assets/8/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil67" properties="svg scripted"
+      
+      />
+<item id="obj1190_image" href="assets/images/obj1190_image.jpeg" media-type="image/jpeg" />
+<item id="video66" href="assets/video/Page-7-2.mp4" media-type="video/mp4" />
+<item id="thumbnail8" href="assets/8/thumbnail.png" media-type="image/png" />
+<item id="loading8" href="assets/8/loading.jpg" media-type="image/jpeg" />
+<item id="audio68" href="assets/8/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil67" href="assets/8/spe.smil" media-type="application/smil+xml"/>
+<!--page 8: end-->
+<!--page 9-->
+<item id="js9" href="assets/9/actions.js" media-type="text/javascript" />
+<item id="css9" href="assets/9/styles.css" media-type="text/css"/>
+<item id="page9" pageid="1192"
+      href="assets/9/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil74" properties="svg scripted"
+      
+      />
+<item id="obj1242_image" href="assets/images/obj1242_image.jpeg" media-type="image/jpeg" />
+<item id="video69" href="assets/video/Page-8.mp4" media-type="video/mp4" />
+<item id="thumbnail9" href="assets/9/thumbnail.png" media-type="image/png" />
+<item id="loading9" href="assets/9/loading.jpg" media-type="image/jpeg" />
+<item id="audio75" href="assets/9/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil74" href="assets/9/spe.smil" media-type="application/smil+xml"/>
+<!--page 9: end-->
+<!--page 10-->
+<item id="js10" href="assets/10/actions.js" media-type="text/javascript" />
+<item id="css10" href="assets/10/styles.css" media-type="text/css"/>
+<item id="page10" pageid="1244"
+      href="assets/10/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil81" properties="svg scripted"
+      
+      />
+<item id="obj1294_image" href="assets/images/obj1294_image.jpeg" media-type="image/jpeg" />
+<item id="video76" href="assets/video/Page-9g.mp4" media-type="video/mp4" />
+<item id="thumbnail10" href="assets/10/thumbnail.png" media-type="image/png" />
+<item id="loading10" href="assets/10/loading.jpg" media-type="image/jpeg" />
+<item id="audio82" href="assets/10/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil81" href="assets/10/spe.smil" media-type="application/smil+xml"/>
+<!--page 10: end-->
+<!--page 11-->
+<item id="js11" href="assets/11/actions.js" media-type="text/javascript" />
+<item id="css11" href="assets/11/styles.css" media-type="text/css"/>
+<item id="page11" pageid="1296"
+      href="assets/11/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil88" properties="svg scripted"
+      
+      />
+<item id="obj1346_image" href="assets/images/obj1346_image.jpeg" media-type="image/jpeg" />
+<item id="video83" href="assets/video/Page10.mp4" media-type="video/mp4" />
+<item id="thumbnail11" href="assets/11/thumbnail.png" media-type="image/png" />
+<item id="loading11" href="assets/11/loading.jpg" media-type="image/jpeg" />
+<item id="audio89" href="assets/11/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil88" href="assets/11/spe.smil" media-type="application/smil+xml"/>
+<!--page 11: end-->
+<!--page 12-->
+<item id="js12" href="assets/12/actions.js" media-type="text/javascript" />
+<item id="css12" href="assets/12/styles.css" media-type="text/css"/>
+<item id="page12" pageid="1348"
+      href="assets/12/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil95" properties="svg scripted"
+      
+      />
+<item id="obj1398_image" href="assets/images/obj1398_image.jpeg" media-type="image/jpeg" />
+<item id="video94" href="assets/video/Page11.mp4" media-type="video/mp4" />
+<item id="thumbnail12" href="assets/12/thumbnail.png" media-type="image/png" />
+<item id="loading12" href="assets/12/loading.jpg" media-type="image/jpeg" />
+<item id="audio96" href="assets/12/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil95" href="assets/12/spe.smil" media-type="application/smil+xml"/>
+<!--page 12: end-->
+<!--page 13-->
+<item id="js13" href="assets/13/actions.js" media-type="text/javascript" />
+<item id="css13" href="assets/13/styles.css" media-type="text/css"/>
+<item id="page13" pageid="1400"
+      href="assets/13/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil102" properties="svg scripted"
+      
+      />
+<item id="obj1450_image" href="assets/images/obj1450_image.jpeg" media-type="image/jpeg" />
+<item id="video97" href="assets/video/Page12.mp4" media-type="video/mp4" />
+<item id="thumbnail13" href="assets/13/thumbnail.png" media-type="image/png" />
+<item id="loading13" href="assets/13/loading.jpg" media-type="image/jpeg" />
+<item id="audio103" href="assets/13/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil102" href="assets/13/spe.smil" media-type="application/smil+xml"/>
+<!--page 13: end-->
+<!--page 14-->
+<item id="js14" href="assets/14/actions.js" media-type="text/javascript" />
+<item id="css14" href="assets/14/styles.css" media-type="text/css"/>
+<item id="page14" pageid="1452"
+      href="assets/14/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil109" properties="svg scripted"
+      
+      />
+<item id="obj1502_image" href="assets/images/obj1502_image.jpeg" media-type="image/jpeg" />
+<item id="video104" href="assets/video/Page13.mp4" media-type="video/mp4" />
+<item id="thumbnail14" href="assets/14/thumbnail.png" media-type="image/png" />
+<item id="loading14" href="assets/14/loading.jpg" media-type="image/jpeg" />
+<item id="audio110" href="assets/14/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil109" href="assets/14/spe.smil" media-type="application/smil+xml"/>
+<!--page 14: end-->
+<!--page 15-->
+<item id="js15" href="assets/15/actions.js" media-type="text/javascript" />
+<item id="css15" href="assets/15/styles.css" media-type="text/css"/>
+<item id="page15" pageid="1504"
+      href="assets/15/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil116" properties="svg scripted"
+      
+      />
+<item id="obj1557_image" href="assets/images/obj1557_image.jpeg" media-type="image/jpeg" />
+<item id="video115" href="assets/video/Page14.mp4" media-type="video/mp4" />
+<item id="thumbnail15" href="assets/15/thumbnail.png" media-type="image/png" />
+<item id="loading15" href="assets/15/loading.jpg" media-type="image/jpeg" />
+<item id="audio117" href="assets/15/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil116" href="assets/15/spe.smil" media-type="application/smil+xml"/>
+<!--page 15: end-->
+<!--page 16-->
+<item id="js16" href="assets/16/actions.js" media-type="text/javascript" />
+<item id="css16" href="assets/16/styles.css" media-type="text/css"/>
+<item id="page16" pageid="2597"
+      href="assets/16/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil122" properties="svg scripted"
+      
+      />
+<item id="video118" href="assets/video/Fill-in-the-blanks.mp4" media-type="video/mp4" />
+<item id="thumbnail16" href="assets/16/thumbnail.png" media-type="image/png" />
+<item id="loading16" href="assets/16/loading.jpg" media-type="image/jpeg" />
+<item id="audio123" href="assets/16/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil122" href="assets/16/spe.smil" media-type="application/smil+xml"/>
+<!--page 16: end-->
+<!--page 17-->
+<item id="js17" href="assets/17/actions.js" media-type="text/javascript" />
+<item id="css17" href="assets/17/styles.css" media-type="text/css"/>
+<item id="page17" pageid="2647"
+      href="assets/17/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil128" properties="svg scripted"
+      
+      />
+<item id="video124" href="assets/video/complete-the-quiznbg.mp4" media-type="video/mp4" />
+<item id="thumbnail17" href="assets/17/thumbnail.png" media-type="image/png" />
+<item id="loading17" href="assets/17/loading.jpg" media-type="image/jpeg" />
+<item id="audio129" href="assets/17/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil128" href="assets/17/spe.smil" media-type="application/smil+xml"/>
+<!--page 17: end-->
+<!--page 18-->
+<item id="js18" href="assets/18/actions.js" media-type="text/javascript" />
+<item id="css18" href="assets/18/styles.css" media-type="text/css"/>
+<item id="page18" pageid="2726"
+      href="assets/18/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil134" properties="svg scripted"
+      
+      />
+<item id="video130" href="assets/video/-State-True-or-Falsenbg.mp4" media-type="video/mp4" />
+<item id="thumbnail18" href="assets/18/thumbnail.png" media-type="image/png" />
+<item id="loading18" href="assets/18/loading.jpg" media-type="image/jpeg" />
+<item id="audio135" href="assets/18/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil134" href="assets/18/spe.smil" media-type="application/smil+xml"/>
+<!--page 18: end-->
+<!--page 19-->
+<item id="js19" href="assets/19/actions.js" media-type="text/javascript" />
+<item id="css19" href="assets/19/styles.css" media-type="text/css"/>
+<item id="page19" pageid="3039"
+      href="assets/19/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil141" properties="svg scripted"
+      
+      />
+<item id="obj3518_image" href="assets/images/obj3518_image.jpeg" media-type="image/jpeg" />
+<item id="obj3072_image" href="assets/images/obj3072_image.jpeg" media-type="image/jpeg" />
+<item id="video137" href="assets/video/Beside.mp4" media-type="video/mp4" />
+<item id="thumbnail19" href="assets/19/thumbnail.png" media-type="image/png" />
+<item id="loading19" href="assets/19/loading.jpg" media-type="image/jpeg" />
+<item id="audio142" href="assets/19/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil141" href="assets/19/spe.smil" media-type="application/smil+xml"/>
+<!--page 19: end-->
+<!--page 20-->
+<item id="js20" href="assets/20/actions.js" media-type="text/javascript" />
+<item id="css20" href="assets/20/styles.css" media-type="text/css"/>
+<item id="page20" pageid="2926"
+      href="assets/20/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil148" properties="svg scripted"
+      
+      />
+<item id="obj2967_image" href="assets/images/obj2967_image.jpeg" media-type="image/jpeg" />
+<item id="video144" href="assets/video/gCoop.mp4" media-type="video/mp4" />
+<item id="thumbnail20" href="assets/20/thumbnail.png" media-type="image/png" />
+<item id="loading20" href="assets/20/loading.jpg" media-type="image/jpeg" />
+<item id="audio149" href="assets/20/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil148" href="assets/20/spe.smil" media-type="application/smil+xml"/>
+<!--page 20: end-->
+<!--page 21-->
+<item id="js21" href="assets/21/actions.js" media-type="text/javascript" />
+<item id="css21" href="assets/21/styles.css" media-type="text/css"/>
+<item id="page21" pageid="3074"
+      href="assets/21/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil155" properties="svg scripted"
+      
+      />
+<item id="obj3116_image" href="assets/images/obj3116_image.jpeg" media-type="image/jpeg" />
+<item id="video151" href="assets/video/gunder.mp4" media-type="video/mp4" />
+<item id="thumbnail21" href="assets/21/thumbnail.png" media-type="image/png" />
+<item id="loading21" href="assets/21/loading.jpg" media-type="image/jpeg" />
+<item id="audio156" href="assets/21/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil155" href="assets/21/spe.smil" media-type="application/smil+xml"/>
+<!--page 21: end-->
+<!--page 22-->
+<item id="js22" href="assets/22/actions.js" media-type="text/javascript" />
+<item id="css22" href="assets/22/styles.css" media-type="text/css"/>
+<item id="page22" pageid="3152"
+      href="assets/22/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil162" properties="svg scripted"
+      
+      />
+<item id="obj3184_image" href="assets/images/obj3184_image.jpeg" media-type="image/jpeg" />
+<item id="video158" href="assets/video/Glive.mp4" media-type="video/mp4" />
+<item id="thumbnail22" href="assets/22/thumbnail.png" media-type="image/png" />
+<item id="loading22" href="assets/22/loading.jpg" media-type="image/jpeg" />
+<item id="audio163" href="assets/22/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil162" href="assets/22/spe.smil" media-type="application/smil+xml"/>
+<!--page 22: end-->
+<!--page 23-->
+<item id="js23" href="assets/23/actions.js" media-type="text/javascript" />
+<item id="css23" href="assets/23/styles.css" media-type="text/css"/>
+<item id="page23" pageid="3186"
+      href="assets/23/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil169" properties="svg scripted"
+      
+      />
+<item id="obj3218_image" href="assets/images/obj3218_image.jpeg" media-type="image/jpeg" />
+<item id="video165" href="assets/video/Gnear.mp4" media-type="video/mp4" />
+<item id="thumbnail23" href="assets/23/thumbnail.png" media-type="image/png" />
+<item id="loading23" href="assets/23/loading.jpg" media-type="image/jpeg" />
+<item id="audio170" href="assets/23/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil169" href="assets/23/spe.smil" media-type="application/smil+xml"/>
+<!--page 23: end-->
+<!--page 24-->
+<item id="js24" href="assets/24/actions.js" media-type="text/javascript" />
+<item id="css24" href="assets/24/styles.css" media-type="text/css"/>
+<item id="page24" pageid="3254"
+      href="assets/24/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil176" properties="svg scripted"
+      
+      />
+<item id="video172" href="assets/video/GIn-Front.mp4" media-type="video/mp4" />
+<item id="obj3286_image" href="assets/images/obj3286_image.jpeg" media-type="image/jpeg" />
+<item id="thumbnail24" href="assets/24/thumbnail.png" media-type="image/png" />
+<item id="loading24" href="assets/24/loading.jpg" media-type="image/jpeg" />
+<item id="audio177" href="assets/24/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil176" href="assets/24/spe.smil" media-type="application/smil+xml"/>
+<!--page 24: end-->
+<!--page 25-->
+<item id="js25" href="assets/25/actions.js" media-type="text/javascript" />
+<item id="css25" href="assets/25/styles.css" media-type="text/css"/>
+<item id="page25" pageid="3288"
+      href="assets/25/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil183" properties="svg scripted"
+      
+      />
+<item id="obj3320_image" href="assets/images/obj3320_image.jpeg" media-type="image/jpeg" />
+<item id="video179" href="assets/video/Behind.mp4" media-type="video/mp4" />
+<item id="thumbnail25" href="assets/25/thumbnail.png" media-type="image/png" />
+<item id="loading25" href="assets/25/loading.jpg" media-type="image/jpeg" />
+<item id="audio184" href="assets/25/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil183" href="assets/25/spe.smil" media-type="application/smil+xml"/>
+<!--page 25: end-->
+<!--page 26-->
+<item id="js26" href="assets/26/actions.js" media-type="text/javascript" />
+<item id="css26" href="assets/26/styles.css" media-type="text/css"/>
+<item id="page26" pageid="3391"
+      href="assets/26/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil190" properties="svg scripted"
+      
+      />
+<item id="obj3424_image" href="assets/images/obj3424_image.jpeg" media-type="image/jpeg" />
+<item id="video186" href="assets/video/Bite.mp4" media-type="video/mp4" />
+<item id="thumbnail26" href="assets/26/thumbnail.png" media-type="image/png" />
+<item id="loading26" href="assets/26/loading.jpg" media-type="image/jpeg" />
+<item id="audio191" href="assets/26/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil190" href="assets/26/spe.smil" media-type="application/smil+xml"/>
+<!--page 26: end-->
+<!--page 27-->
+<item id="js27" href="assets/27/actions.js" media-type="text/javascript" />
+<item id="css27" href="assets/27/styles.css" media-type="text/css"/>
+<item id="page27" pageid="2925"
+      href="assets/27/page.xhtml" media-type="application/xhtml+xml" media-overlay="smil192" properties="svg scripted"
+      
+      />
+<item id="thumbnail27" href="assets/27/thumbnail.png" media-type="image/png" />
+<item id="loading27" href="assets/27/loading.jpg" media-type="image/jpeg" />
+<item id="audio193" href="assets/27/audio/spe.mp3" media-type="audio/mpeg" />
+<item id="smil192" href="assets/27/spe.smil" media-type="application/smil+xml"/>
+<!--page 27: end-->
+	</manifest>
+	
+	<spine page-progression-direction="ltr">
+		<itemref idref="page1" />
+<itemref idref="page2" />
+<itemref idref="page3" />
+<itemref idref="page4" />
+<itemref idref="page5" />
+<itemref idref="page6" />
+<itemref idref="page7" />
+<itemref idref="page8" />
+<itemref idref="page9" />
+<itemref idref="page10" />
+<itemref idref="page11" />
+<itemref idref="page12" />
+<itemref idref="page13" />
+<itemref idref="page14" />
+<itemref idref="page15" />
+<itemref idref="page16" />
+<itemref idref="page17" />
+<itemref idref="page18" />
+<itemref idref="page19" />
+<itemref idref="page20" />
+<itemref idref="page21" />
+<itemref idref="page22" />
+<itemref idref="page23" />
+<itemref idref="page24" />
+<itemref idref="page25" />
+<itemref idref="page26" />
+<itemref idref="page27" />
+	</spine>
+	
+	<guide> 
+      <reference type="cover" title="Cover" href="assets/1/page.xhtml"/>
+      <reference type="text" title="Story start" href="assets/2/page.xhtml"/>
+  </guide>	
+</package>
